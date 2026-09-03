@@ -1,0 +1,12 @@
+services:
+  cashguard:
+    build: .
+    container_name: cashguard-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - cashguard_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  cashguard_data:
